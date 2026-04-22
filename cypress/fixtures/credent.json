@@ -1,0 +1,10 @@
+{
+ "usernamefield": "[data-test='username']",
+ "passwordfield": "[data-test='password']",
+  "loginbutton": "[data-test='login-button']",
+ "standard": "standard_user",
+  "locked": "locked_out_user",
+  "problem": "problem_user",
+  "performance": "performance_glitch_user",
+  "password": "secret_sauce"
+}
